@@ -43,8 +43,8 @@
       <code>Next.js (App Router)</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Cloudflare</code> <code>Resend</code> <code>Vercel</code>
     </td>
     <td width="50%" valign="top">
-      <h3>The Breadboard &nbsp;<code>Workspace</code></h3>
-      Collaborative workspace web app featuring Kanban task management, meeting agendas and minutes, and Google OAuth &amp; Calendar sync.
+      <h3>The Breadboard &nbsp;<code>Full-Stack</code></h3>
+      Full-stack collaborative workspace web app featuring Kanban task management, meeting agendas and minutes, and Google OAuth &amp; Calendar sync.
       <br /><br />
       <code>TypeScript</code> <code>Supabase</code> <code>Google OAuth</code> <code>Google Calendar API</code>
     </td>
@@ -69,10 +69,3 @@
 
 **Bachelor of Science in Computer Science** *(Cum Laude)*  
 New Era University · 2021 – 2025
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SimounReyes&show_icons=true&hide_border=true&bg_color=00000000&title_color=71717A&text_color=A1A1AA&icon_color=E4E4E7" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SimounReyes&layout=compact&hide_border=true&bg_color=00000000&title_color=71717A&text_color=A1A1AA" height="150" alt="Top Languages" />
-</div>
