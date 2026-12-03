@@ -46,7 +46,7 @@
       <h3>The Breadboard &nbsp;<code>Full-Stack</code></h3>
       Full-stack collaborative workspace web app featuring Kanban task management, meeting agendas and minutes, and Google OAuth &amp; Calendar sync.
       <br /><br />
-      <code>TypeScript</code> <code>Supabase</code> <code>Google OAuth</code> <code>Google Calendar API</code>
+      <code>Next.js (App Router)</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Google OAuth</code> <code>Google Calendar API</code>
     </td>
   </tr>
 </table>
@@ -60,6 +60,7 @@
 | **Languages** | `TypeScript` `Python` `Java` `Dart` `SQL` |
 | **Frontend** | `Next.js` `React` `Flutter` `Tailwind CSS` `shadcn/ui` `TanStack Query` `React Hook Form` `Zod` |
 | **Backend & Data** | `Supabase` `PostgreSQL` `FastAPI` `IBM DB2` |
+| **AI & ML** | `Machine Learning` `Deep Learning` `NumPy` `Pandas` `scikit-learn` `PyTorch` |
 | **Infra & Tools** | `GitHub Actions` `Vercel` `Cloudflare` `Resend` `Stripe` `Rive` |
 | **Data Viz** | `Recharts` `Power BI` `Tableau` |
 
