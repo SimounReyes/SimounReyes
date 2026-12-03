@@ -1,86 +1,78 @@
+<div align="center">
+
 # Simoun Irwin G. Reyes
 
-**Full-Stack Web Developer** · Lead Developer at **snwchstudios**
+**Full-Stack Web Developer** · Lead Developer at **snwchstudios**  
+*Building scalable web systems, clean UI architectures, and real-world operational workflows.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simoun-irwin-g-reyes)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/SimounReyes)
-[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:simounirwinr@gmail.com)
+<br />
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simoun-irwin-g-reyes)
+[![GitHub](https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SimounReyes)
+[![Email](https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simounirwinr@gmail.com)
 
-## Experience
-
-### Computer Programmer II
-*Digital Transformation Office (DTO), USTP System · Oct 2025 – Present*
-
-* Architect frontend UI systems and full-stack features for **Edusync**, standardizing reusable modal patterns, role-based dashboards, and form validation across the platform.
-* Implement complex operational workflows including Stripe, cash, and PaymentOrder billing portals, teller queueing, capacity checks, and multi-stage admin approval and releasing.
+</div>
 
 ---
 
-## Projects
+### Currently
 
-### Edusync
-Full-stack university ERP and student services platform covering document requests, appointments, facility and equipment reservations, scholarships, graduation management, and billing ledgers.  
-`Next.js` `React` `TypeScript` `Tailwind CSS` `TanStack Query` `Zod` `Stripe`
-
-### The Filling Station
-Full-stack web application built for scalable content and transactional email workflows.  
-`Next.js (App Router)` `TypeScript` `Tailwind CSS` `Supabase` `Cloudflare` `Resend` `Vercel`
-
-### The Breadboard
-Collaborative workspace web app featuring Kanban task management, meeting agendas and minutes, and Google OAuth & Calendar integration.  
-`TypeScript` `Supabase` `Google OAuth` `Google Calendar API`
+> **Computer Programmer II** — Digital Transformation Office (DTO), USTP System *(Oct 2025 – Present)*  
+> Architecting frontend UI systems and full-stack operational modules for **[EduSync](https://edusync.ustp.edu.ph/)**, standardizing reusable modal patterns, role-based dashboards, and multi-stage approval, queueing, and payment workflows.
 
 ---
 
-## Skill Set
+### Featured Projects
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=0175C2)
-![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend**  
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=02569B)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-18181B?style=flat-square&logo=reactquery&logoColor=FF4154)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-18181B?style=flat-square&logo=reacthookform&logoColor=EC5990)
-![Zod](https://img.shields.io/badge/Zod-18181B?style=flat-square&logo=zod&logoColor=3E67B1)
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
-
-**Backend & Databases**  
-![Supabase](https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1)
-![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688)
-![DB2](https://img.shields.io/badge/IBM_DB2-18181B?style=flat-square&logo=ibm&logoColor=white)
-
-**Cloud, DevOps & Tools**  
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Resend](https://img.shields.io/badge/Resend-18181B?style=flat-square&logo=resend&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-18181B?style=flat-square&logo=stripe&logoColor=635BFF)
-![VS Code](https://img.shields.io/badge/VS_Code-18181B?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-18181B?style=flat-square&logo=intellijidea&logoColor=white)
-![Rive](https://img.shields.io/badge/Rive-18181B?style=flat-square&logo=rive&logoColor=white)
-
-**Data Visualization**  
-![Recharts](https://img.shields.io/badge/Recharts-18181B?style=flat-square&logo=react&logoColor=22B5BF)
-![Power BI](https://img.shields.io/badge/Power_BI-18181B?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Tableau](https://img.shields.io/badge/Tableau-18181B?style=flat-square&logo=tableau&logoColor=E97627)
+<table>
+  <tr>
+    <td colspan="2" width="100%">
+      <h3><a href="https://edusync.ustp.edu.ph/">EduSync</a> &nbsp;<code>Enterprise ERP</code></h3>
+      A multi-campus university ERP and Educational Quality Assurance (EQA) platform for USTP centralizing academic management, outcomes-based competency tracking (OBE/PSF), and automated accreditation compliance (CHED, Washington Accord, ISO 21001).
+      <br /><br />
+      <strong>My Contributions:</strong> Built and maintained the student services and operational modules—document requests, appointments, facility &amp; equipment reservations, scholarships, graduation management, billing ledgers, teller queueing, and Stripe/cash/PaymentOrder releasing workflows.
+      <br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>TanStack Query</code> <code>Zod</code> <code>Stripe</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>The Filling Station &nbsp;<code>Full-Stack</code></h3>
+      Full-stack web application engineered for scalable content management and automated transactional email workflows.
+      <br /><br />
+      <code>Next.js (App Router)</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Cloudflare</code> <code>Resend</code> <code>Vercel</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>The Breadboard &nbsp;<code>Workspace</code></h3>
+      Collaborative workspace web app featuring Kanban task management, meeting agendas and minutes, and Google OAuth &amp; Calendar sync.
+      <br /><br />
+      <code>TypeScript</code> <code>Supabase</code> <code>Google OAuth</code> <code>Google Calendar API</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Education
+### Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` `Python` `Java` `Dart` `SQL` |
+| **Frontend** | `Next.js` `React` `Flutter` `Tailwind CSS` `shadcn/ui` `TanStack Query` `React Hook Form` `Zod` |
+| **Backend & Data** | `Supabase` `PostgreSQL` `FastAPI` `IBM DB2` |
+| **Infra & Tools** | `GitHub Actions` `Vercel` `Cloudflare` `Resend` `Stripe` `Rive` |
+| **Data Viz** | `Recharts` `Power BI` `Tableau` |
+
+---
+
+### Education
 
 **Bachelor of Science in Computer Science** *(Cum Laude)*  
-*New Era University · 2021 – 2025*
+New Era University · 2021 – 2025
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SimounReyes&show_icons=true&hide_border=true&bg_color=00000000&title_color=71717A&text_color=A1A1AA&icon_color=E4E4E7" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SimounReyes&layout=compact&hide_border=true&bg_color=00000000&title_color=71717A&text_color=A1A1AA" height="150" alt="Top Languages" />
+</div>
