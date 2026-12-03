@@ -59,7 +59,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://the-filling-station-psi.vercel.app">The Filling Station</a> &nbsp;<code>snwchstudios</code></h3>
+      <h3>The Filling Station &nbsp;<code>snwchstudios</code></h3>
       Editorial publishing platform and psychology-grounded personality quiz (<em>“What’s Your Filling?”</em>).
       <ul>
         <li>Archetype-filtered essay feed and interactive card-deck reader</li>
