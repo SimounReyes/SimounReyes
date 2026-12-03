@@ -18,7 +18,7 @@
 ### Currently
 
 > **Computer Programmer II** — Digital Transformation Office (DTO), USTP System *(Oct 2025 – Present)*  
-> Architecting frontend UI systems and full-stack operational modules for **[EduSync](https://edusync.ustp.edu.ph/)**, standardizing reusable modal patterns, role-based dashboards, and multi-stage approval, queueing, and payment workflows.
+> Building frontend UI systems and full-stack operational modules for **[EduSync](https://edusync.ustp.edu.ph/)**, standardizing reusable modal patterns, role-based dashboards, and multi-stage approval, queueing, and payment workflows.
 
 ---
 
